@@ -1,0 +1,5 @@
+id,account,merchant,category,amount,date
+1,Personal/SOHO,Stripe,Healthcare planning,131.37,2021-01-02
+2,Personal/SOHO,Stripe,Healthcare planning,300.69,2022-10-25
+3,Personal/SOHO,Stripe,Healthcare planning,320.96,2024-08-16
+4,Personal/SOHO,Stripe,Healthcare planning,392.62,2026-06-08

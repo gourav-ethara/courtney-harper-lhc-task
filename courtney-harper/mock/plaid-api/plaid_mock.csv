@@ -1,0 +1,221 @@
+id,account,merchant,category,amount,date
+1,Primary Checking,Payroll,Income,2087.89,2021-01-01
+2,Primary Checking,Mortgage/Rent,Expense,-1455.43,2021-01-02
+3,Primary Checking,Grocery Market,Expense,-148.92,2021-01-03
+4,Primary Checking,Utilities,Expense,-213.14,2021-01-04
+5,Primary Checking,Mobile Phone,Expense,-92.59,2021-01-05
+6,Primary Checking,Insurance,Expense,-176.37,2021-01-06
+7,Primary Checking,Fuel,Expense,-65.81,2021-01-07
+8,Primary Checking,Streaming,Expense,-1.75,2021-01-08
+9,Primary Checking,Dining,Expense,-52.78,2021-01-09
+10,Primary Checking,Savings Transfer,Expense,-238.69,2021-01-10
+11,Primary Checking,Payroll,Income,2106.92,2021-04-01
+12,Primary Checking,Mortgage/Rent,Expense,-1444.35,2021-04-02
+13,Primary Checking,Grocery Market,Expense,-161.90,2021-04-03
+14,Primary Checking,Utilities,Expense,-218.11,2021-04-04
+15,Primary Checking,Mobile Phone,Expense,-86.74,2021-04-05
+16,Primary Checking,Insurance,Expense,-177.79,2021-04-06
+17,Primary Checking,Fuel,Expense,-77.93,2021-04-07
+18,Primary Checking,Streaming,Expense,-7.45,2021-04-08
+19,Primary Checking,Dining,Expense,-51.49,2021-04-09
+20,Primary Checking,Savings Transfer,Expense,-254.92,2021-04-10
+21,Primary Checking,Payroll,Income,2103.83,2021-07-01
+22,Primary Checking,Mortgage/Rent,Expense,-1467.32,2021-07-02
+23,Primary Checking,Grocery Market,Expense,-177.55,2021-07-03
+24,Primary Checking,Utilities,Expense,-207.44,2021-07-04
+25,Primary Checking,Mobile Phone,Expense,-81.87,2021-07-05
+26,Primary Checking,Insurance,Expense,-167.11,2021-07-06
+27,Primary Checking,Fuel,Expense,-61.25,2021-07-07
+28,Primary Checking,Streaming,Expense,-17.62,2021-07-08
+29,Primary Checking,Dining,Expense,-57.57,2021-07-09
+30,Primary Checking,Savings Transfer,Expense,-233.95,2021-07-10
+31,Primary Checking,Payroll,Income,2115.25,2021-10-01
+32,Primary Checking,Mortgage/Rent,Expense,-1443.39,2021-10-02
+33,Primary Checking,Grocery Market,Expense,-181.40,2021-10-03
+34,Primary Checking,Utilities,Expense,-196.25,2021-10-04
+35,Primary Checking,Mobile Phone,Expense,-89.44,2021-10-05
+36,Primary Checking,Insurance,Expense,-190.72,2021-10-06
+37,Primary Checking,Fuel,Expense,-83.33,2021-10-07
+38,Primary Checking,Streaming,Expense,-22.27,2021-10-08
+39,Primary Checking,Dining,Expense,-38.60,2021-10-09
+40,Primary Checking,Savings Transfer,Expense,-263.86,2021-10-10
+41,Primary Checking,Payroll,Income,2092.40,2022-01-01
+42,Primary Checking,Mortgage/Rent,Expense,-1461.27,2022-01-02
+43,Primary Checking,Grocery Market,Expense,-170.43,2022-01-03
+44,Primary Checking,Utilities,Expense,-196.57,2022-01-04
+45,Primary Checking,Mobile Phone,Expense,-101.25,2022-01-05
+46,Primary Checking,Insurance,Expense,-176.66,2022-01-06
+47,Primary Checking,Fuel,Expense,-52.96,2022-01-07
+48,Primary Checking,Streaming,Expense,-8.79,2022-01-08
+49,Primary Checking,Dining,Expense,-48.30,2022-01-09
+50,Primary Checking,Savings Transfer,Expense,-237.30,2022-01-10
+51,Primary Checking,Payroll,Income,2082.14,2022-04-01
+52,Primary Checking,Mortgage/Rent,Expense,-1451.48,2022-04-02
+53,Primary Checking,Grocery Market,Expense,-177.77,2022-04-03
+54,Primary Checking,Utilities,Expense,-227.07,2022-04-04
+55,Primary Checking,Mobile Phone,Expense,-78.33,2022-04-05
+56,Primary Checking,Insurance,Expense,-171.51,2022-04-06
+57,Primary Checking,Fuel,Expense,-78.67,2022-04-07
+58,Primary Checking,Streaming,Expense,-18.10,2022-04-08
+59,Primary Checking,Dining,Expense,-40.44,2022-04-09
+60,Primary Checking,Savings Transfer,Expense,-247.47,2022-04-10
+61,Primary Checking,Payroll,Income,2108.29,2022-07-01
+62,Primary Checking,Mortgage/Rent,Expense,-1441.42,2022-07-02
+63,Primary Checking,Grocery Market,Expense,-170.36,2022-07-03
+64,Primary Checking,Utilities,Expense,-214.00,2022-07-04
+65,Primary Checking,Mobile Phone,Expense,-68.00,2022-07-05
+66,Primary Checking,Insurance,Expense,-172.45,2022-07-06
+67,Primary Checking,Fuel,Expense,-64.58,2022-07-07
+68,Primary Checking,Streaming,Expense,-35.14,2022-07-08
+69,Primary Checking,Dining,Expense,-60.07,2022-07-09
+70,Primary Checking,Savings Transfer,Expense,-256.98,2022-07-10
+71,Primary Checking,Payroll,Income,2106.39,2022-10-01
+72,Primary Checking,Mortgage/Rent,Expense,-1449.91,2022-10-02
+73,Primary Checking,Grocery Market,Expense,-153.52,2022-10-03
+74,Primary Checking,Utilities,Expense,-194.45,2022-10-04
+75,Primary Checking,Mobile Phone,Expense,-84.31,2022-10-05
+76,Primary Checking,Insurance,Expense,-174.94,2022-10-06
+77,Primary Checking,Fuel,Expense,-64.08,2022-10-07
+78,Primary Checking,Streaming,Expense,-31.71,2022-10-08
+79,Primary Checking,Dining,Expense,-54.16,2022-10-09
+80,Primary Checking,Savings Transfer,Expense,-257.40,2022-10-10
+81,Primary Checking,Payroll,Income,2108.94,2023-01-01
+82,Primary Checking,Mortgage/Rent,Expense,-1461.71,2023-01-02
+83,Primary Checking,Grocery Market,Expense,-149.56,2023-01-03
+84,Primary Checking,Utilities,Expense,-212.83,2023-01-04
+85,Primary Checking,Mobile Phone,Expense,-68.62,2023-01-05
+86,Primary Checking,Insurance,Expense,-183.22,2023-01-06
+87,Primary Checking,Fuel,Expense,-83.19,2023-01-07
+88,Primary Checking,Streaming,Expense,-24.63,2023-01-08
+89,Primary Checking,Dining,Expense,-40.40,2023-01-09
+90,Primary Checking,Savings Transfer,Expense,-263.03,2023-01-10
+91,Primary Checking,Payroll,Income,2113.27,2023-04-01
+92,Primary Checking,Mortgage/Rent,Expense,-1444.86,2023-04-02
+93,Primary Checking,Grocery Market,Expense,-181.98,2023-04-03
+94,Primary Checking,Utilities,Expense,-215.11,2023-04-04
+95,Primary Checking,Mobile Phone,Expense,-100.97,2023-04-05
+96,Primary Checking,Insurance,Expense,-196.13,2023-04-06
+97,Primary Checking,Fuel,Expense,-60.20,2023-04-07
+98,Primary Checking,Streaming,Expense,-22.15,2023-04-08
+99,Primary Checking,Dining,Expense,-61.95,2023-04-09
+100,Primary Checking,Savings Transfer,Expense,-253.41,2023-04-10
+101,Primary Checking,Payroll,Income,2082.56,2023-07-01
+102,Primary Checking,Mortgage/Rent,Expense,-1459.43,2023-07-02
+103,Primary Checking,Grocery Market,Expense,-166.31,2023-07-03
+104,Primary Checking,Utilities,Expense,-216.81,2023-07-04
+105,Primary Checking,Mobile Phone,Expense,-67.10,2023-07-05
+106,Primary Checking,Insurance,Expense,-182.87,2023-07-06
+107,Primary Checking,Fuel,Expense,-86.06,2023-07-07
+108,Primary Checking,Streaming,Expense,-25.97,2023-07-08
+109,Primary Checking,Dining,Expense,-40.98,2023-07-09
+110,Primary Checking,Savings Transfer,Expense,-260.22,2023-07-10
+111,Primary Checking,Payroll,Income,2105.19,2023-10-01
+112,Primary Checking,Mortgage/Rent,Expense,-1438.90,2023-10-02
+113,Primary Checking,Grocery Market,Expense,-148.24,2023-10-03
+114,Primary Checking,Utilities,Expense,-197.85,2023-10-04
+115,Primary Checking,Mobile Phone,Expense,-79.92,2023-10-05
+116,Primary Checking,Insurance,Expense,-196.27,2023-10-06
+117,Primary Checking,Fuel,Expense,-61.77,2023-10-07
+118,Primary Checking,Streaming,Expense,-30.96,2023-10-08
+119,Primary Checking,Dining,Expense,-50.27,2023-10-09
+120,Primary Checking,Savings Transfer,Expense,-247.52,2023-10-10
+121,Primary Checking,Payroll,Income,2085.78,2024-01-01
+122,Primary Checking,Mortgage/Rent,Expense,-1439.15,2024-01-02
+123,Primary Checking,Grocery Market,Expense,-155.04,2024-01-03
+124,Primary Checking,Utilities,Expense,-193.89,2024-01-04
+125,Primary Checking,Mobile Phone,Expense,-70.82,2024-01-05
+126,Primary Checking,Insurance,Expense,-186.45,2024-01-06
+127,Primary Checking,Fuel,Expense,-70.76,2024-01-07
+128,Primary Checking,Streaming,Expense,-29.78,2024-01-08
+129,Primary Checking,Dining,Expense,-38.33,2024-01-09
+130,Primary Checking,Savings Transfer,Expense,-262.84,2024-01-10
+131,Primary Checking,Payroll,Income,2104.39,2024-04-01
+132,Primary Checking,Mortgage/Rent,Expense,-1460.74,2024-04-02
+133,Primary Checking,Grocery Market,Expense,-158.44,2024-04-03
+134,Primary Checking,Utilities,Expense,-194.16,2024-04-04
+135,Primary Checking,Mobile Phone,Expense,-94.48,2024-04-05
+136,Primary Checking,Insurance,Expense,-175.06,2024-04-06
+137,Primary Checking,Fuel,Expense,-58.94,2024-04-07
+138,Primary Checking,Streaming,Expense,-2.25,2024-04-08
+139,Primary Checking,Dining,Expense,-58.95,2024-04-09
+140,Primary Checking,Savings Transfer,Expense,-240.83,2024-04-10
+141,Primary Checking,Payroll,Income,2096.28,2024-07-01
+142,Primary Checking,Mortgage/Rent,Expense,-1448.53,2024-07-02
+143,Primary Checking,Grocery Market,Expense,-175.93,2024-07-03
+144,Primary Checking,Utilities,Expense,-211.14,2024-07-04
+145,Primary Checking,Mobile Phone,Expense,-77.19,2024-07-05
+146,Primary Checking,Insurance,Expense,-181.65,2024-07-06
+147,Primary Checking,Fuel,Expense,-81.09,2024-07-07
+148,Primary Checking,Streaming,Expense,-7.27,2024-07-08
+149,Primary Checking,Dining,Expense,-60.89,2024-07-09
+150,Primary Checking,Savings Transfer,Expense,-265.87,2024-07-10
+151,Primary Checking,Payroll,Income,2109.90,2024-10-01
+152,Primary Checking,Mortgage/Rent,Expense,-1439.24,2024-10-02
+153,Primary Checking,Grocery Market,Expense,-170.66,2024-10-03
+154,Primary Checking,Utilities,Expense,-193.63,2024-10-04
+155,Primary Checking,Mobile Phone,Expense,-84.04,2024-10-05
+156,Primary Checking,Insurance,Expense,-185.73,2024-10-06
+157,Primary Checking,Fuel,Expense,-81.05,2024-10-07
+158,Primary Checking,Streaming,Expense,-15.37,2024-10-08
+159,Primary Checking,Dining,Expense,-40.19,2024-10-09
+160,Primary Checking,Savings Transfer,Expense,-263.57,2024-10-10
+161,Primary Checking,Payroll,Income,2100.75,2025-01-01
+162,Primary Checking,Mortgage/Rent,Expense,-1457.75,2025-01-02
+163,Primary Checking,Grocery Market,Expense,-155.84,2025-01-03
+164,Primary Checking,Utilities,Expense,-227.25,2025-01-04
+165,Primary Checking,Mobile Phone,Expense,-90.31,2025-01-05
+166,Primary Checking,Insurance,Expense,-196.09,2025-01-06
+167,Primary Checking,Fuel,Expense,-67.91,2025-01-07
+168,Primary Checking,Streaming,Expense,-0.66,2025-01-08
+169,Primary Checking,Dining,Expense,-42.15,2025-01-09
+170,Primary Checking,Savings Transfer,Expense,-239.61,2025-01-10
+171,Primary Checking,Payroll,Income,2117.77,2025-04-01
+172,Primary Checking,Mortgage/Rent,Expense,-1447.76,2025-04-02
+173,Primary Checking,Grocery Market,Expense,-181.41,2025-04-03
+174,Primary Checking,Utilities,Expense,-210.63,2025-04-04
+175,Primary Checking,Mobile Phone,Expense,-71.52,2025-04-05
+176,Primary Checking,Insurance,Expense,-181.97,2025-04-06
+177,Primary Checking,Fuel,Expense,-52.79,2025-04-07
+178,Primary Checking,Streaming,Expense,-34.55,2025-04-08
+179,Primary Checking,Dining,Expense,-70.87,2025-04-09
+180,Primary Checking,Savings Transfer,Expense,-245.56,2025-04-10
+181,Primary Checking,Payroll,Income,2088.61,2025-07-01
+182,Primary Checking,Mortgage/Rent,Expense,-1452.38,2025-07-02
+183,Primary Checking,Grocery Market,Expense,-175.09,2025-07-03
+184,Primary Checking,Utilities,Expense,-220.14,2025-07-04
+185,Primary Checking,Mobile Phone,Expense,-100.27,2025-07-05
+186,Primary Checking,Insurance,Expense,-175.74,2025-07-06
+187,Primary Checking,Fuel,Expense,-80.51,2025-07-07
+188,Primary Checking,Streaming,Expense,-18.98,2025-07-08
+189,Primary Checking,Dining,Expense,-65.14,2025-07-09
+190,Primary Checking,Savings Transfer,Expense,-266.17,2025-07-10
+191,Primary Checking,Payroll,Income,2111.34,2025-10-01
+192,Primary Checking,Mortgage/Rent,Expense,-1445.09,2025-10-02
+193,Primary Checking,Grocery Market,Expense,-165.13,2025-10-03
+194,Primary Checking,Utilities,Expense,-210.99,2025-10-04
+195,Primary Checking,Mobile Phone,Expense,-94.58,2025-10-05
+196,Primary Checking,Insurance,Expense,-177.09,2025-10-06
+197,Primary Checking,Fuel,Expense,-68.80,2025-10-07
+198,Primary Checking,Streaming,Expense,-19.85,2025-10-08
+199,Primary Checking,Dining,Expense,-47.22,2025-10-09
+200,Primary Checking,Savings Transfer,Expense,-254.75,2025-10-10
+201,Primary Checking,Payroll,Income,2095.28,2026-01-01
+202,Primary Checking,Mortgage/Rent,Expense,-1433.49,2026-01-02
+203,Primary Checking,Grocery Market,Expense,-161.85,2026-01-03
+204,Primary Checking,Utilities,Expense,-215.09,2026-01-04
+205,Primary Checking,Mobile Phone,Expense,-98.80,2026-01-05
+206,Primary Checking,Insurance,Expense,-195.63,2026-01-06
+207,Primary Checking,Fuel,Expense,-70.41,2026-01-07
+208,Primary Checking,Streaming,Expense,-30.24,2026-01-08
+209,Primary Checking,Dining,Expense,-54.53,2026-01-09
+210,Primary Checking,Savings Transfer,Expense,-235.22,2026-01-10
+211,Primary Checking,Payroll,Income,2092.03,2026-04-01
+212,Primary Checking,Mortgage/Rent,Expense,-1447.28,2026-04-02
+213,Primary Checking,Grocery Market,Expense,-163.32,2026-04-03
+214,Primary Checking,Utilities,Expense,-224.16,2026-04-04
+215,Primary Checking,Mobile Phone,Expense,-90.27,2026-04-05
+216,Primary Checking,Insurance,Expense,-182.57,2026-04-06
+217,Primary Checking,Fuel,Expense,-55.90,2026-04-07
+218,Primary Checking,Streaming,Expense,-19.13,2026-04-08
+219,Primary Checking,Dining,Expense,-43.94,2026-04-09
+220,Primary Checking,Savings Transfer,Expense,-254.52,2026-04-10
